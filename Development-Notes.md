@@ -1,5 +1,7 @@
 Welcome to the gui wiki!
 
+api location: https://rocky-falls-8228.herokuapp.com/api/activities/
+
 This page is to hammer out expectations for what names our api will use.
 
 **Users**
