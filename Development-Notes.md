@@ -1,8 +1,10 @@
 Welcome to the gui wiki!
 
-api location: https://rocky-falls-8228.herokuapp.com/api/activities/
+##api location
 
-This page is to hammer out expectations for what names our api will use.
+https://rocky-falls-8228.herokuapp.com/api/activities/
+
+## Shared expectations for api JSON naming
 
 **Users**
 * username
