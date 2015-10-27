@@ -21,4 +21,4 @@ https://rocky-falls-8228.herokuapp.com/api/activities/
 * user = models.ForeignKey(User)
 * activity = models.ForeignKey(Activity)
 * reps
-* timestamp
+* date (note that this is changed from timestamp because we are recording events by date only)
